@@ -1,0 +1,105 @@
+@media screen and (min-width: 992px) {
+  body {
+    display: flex;
+    flex-direction: row;
+  }
+}
+
+html,
+body {
+  min-width: 290px;
+  color: #4d4e53;
+  background-color: #ffffff;
+  font-family: "Open Sans", Arial, sans-serif;
+  line-height: 1.5;
+}
+
+#navbar {
+  position: fixed;
+  min-width: 290px;
+  top: 0;
+  left: 0;
+  width: 300px;
+  height: 100%;
+  border-right: solid;
+  border-color: rgba(0, 22, 22, 0.4);
+}
+
+header {
+  color: black;
+  margin: 10px;
+  font-size: 1.5em;
+  font-weight: bold;
+}
+
+#main-doc header {
+  text-align: left;
+  margin: 0;
+}
+
+#navbar ul {
+  height: 88%;
+  padding: 0;
+  overflow-y: auto;
+  overflow-x: hidden;
+}
+
+#navbar li {
+  list-style: none;
+  border-top: solid;
+  position: relative;
+  width: 100%;
+  color: #4d4e53;
+}
+
+#navbar a {
+  display: block;
+  padding: 10px;
+  text-decoration: none;
+  color: #4d4e53;
+  cursor: pointer;
+}
+
+#main-doc {
+  position: relative;
+  margin-left: 310px;
+  margin-bottom: 75px;
+  padding: 20px;
+}
+
+section article,
+section li {
+  color: #4d4e53;
+  font-size: 1.25em;
+}
+
+code {
+  display: block;
+  text-align: left;
+  white-space: pre-line;
+  position: relative;
+  word-break: normal;
+  word-wrap: normal;
+  line-height: 2;
+  background-color: #f4f4f4;
+  padding: 15px;
+  margin: 10px;
+  font-family: "Courier New", Courier, monospace;
+  border-radius: 10px;
+}
+
+@media screen and (max-width: 815px) {
+  #navbar {
+    position: static;
+    width: 100%;
+    height: auto;
+    max-height: 750px;
+    border-right: none;
+  }
+  #navbar ul {
+    height: auto;
+  }
+  #main-doc {
+    margin-left: 0;
+  }
+}
